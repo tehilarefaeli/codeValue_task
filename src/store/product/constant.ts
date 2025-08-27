@@ -1,0 +1,7 @@
+
+
+export const LOAD_PRODUCTS ='LOAD_PRODUCTS';
+export const SET_PRODUCTS ='SET_PRODUCTS';
+export const  DELETE_PRODUCT =' DELETE_PRODUCT';
+export const  FILTER_BY_PRODUCT ='FILTER_BY_PRODUCT';
+export const  RESET_FILTER ='RESET_FILTER';
